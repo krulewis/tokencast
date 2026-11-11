@@ -31,3 +31,8 @@ build/
 
 # macOS
 .DS_Store
+
+# local credentials / OS noise
+.mcpregistry_*_token
+.DS_Store
+*.verdict-tmp
