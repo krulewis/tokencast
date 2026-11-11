@@ -1,5 +1,16 @@
 # tokencast
 
+**Business root rules:** `/Volumes/Macintosh HD2/Consulting/CLAUDE.md` applies here.
+
+**Client:** Kelly (personal / open-source)
+**Billing model:** n/a — personal open-source project
+**Analytics tool:** PostHog — telemetry events keyed by `install_id`
+**Monitor cadence:** ad-hoc
+**Lifecycle roadmap:** `roadmap.md` (consulting control surface) | `product-roadmap.md` (feature tracker)
+**Skipped workflow steps:** SOW, billing-tracker, invoice-writer, status-report-writer, playwright-qa (CLI/plugin — no browser UI)
+
+---
+
 A Claude Code skill that automatically estimates Anthropic API token costs when a development plan is created, and learns from actual usage over time to improve accuracy via calibration factors.
 
 ## Repo
@@ -80,5 +91,5 @@ When completing work, update:
 - `docs/gotchas.md` — if new gotchas discovered or existing ones resolved
 - `docs/plans/index.md` — if new plan files added to docs/plans/
 - `docs/wiki/` — whichever wiki pages cover the changed functionality
-- `ROADMAP.md` if version or milestone status changed
+- `product-roadmap.md` if version or milestone status changed (renamed from ROADMAP.md — macOS case collision with consulting roadmap.md)
 
