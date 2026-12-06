@@ -44,7 +44,6 @@ A Claude Code skill that automatically estimates Anthropic API token costs when 
 | `src/tokencast_mcp/tools/disable_telemetry.py` | Handler for `disable_telemetry` tool — creates `~/.tokencast/no-telemetry` file (v0.1.5+) |
 | `docs/wiki/` | GitHub wiki source — Home, How-It-Works, Installation, Configuration, Calibration, Roadmap, Attribution |
 | `docs/attribution-protocol.md` | Framework-agnostic attribution protocol spec (v1) |
-| `docs/phase-1-execution-plan.md` | Owner decisions and story inventory (Phase 1 completed) |
 | `README.md` | Repo root README (PyPI package docs) |
 | `pyproject.toml` | Package metadata; entry point `tokencast-mcp = "tokencast_mcp.server:main"` |
 
@@ -78,7 +77,6 @@ python3 -m pytest tests/test_mcp_scaffold.py -v
 When completing work, update:
 - `docs/architecture.md` — if architecture decisions or coding conventions changed
 - `docs/gotchas.md` — if new gotchas discovered or existing ones resolved
-- `docs/plans/index.md` — if new plan files added to docs/plans/
 - `docs/wiki/` — whichever wiki pages cover the changed functionality
 - `ROADMAP.md` if version or milestone status changed
 
